@@ -1,0 +1,66 @@
+.fin-page,.fin-form{display:grid;gap:18px;min-width:0}
+.fin-page{font-variant-numeric:tabular-nums}
+.fin-page>*,.fin-form>*{min-width:0}
+.fin-form p{line-height:1.65;margin:0}
+.fin-form .field>*:last-child,.fin-search input,.fin-person-value input{box-sizing:border-box;width:100%;min-width:0}
+.fin-form .field,.fin-search{display:grid;gap:7px}
+.fin-person input[type=checkbox]{width:16px;height:16px;margin:0;accent-color:#28674e}
+.fin-person label{display:flex;align-items:center;gap:9px;overflow-wrap:anywhere;min-width:0}
+.fin-fieldset{min-width:0;margin:0;padding:14px;border:1px solid #dce3db;border-radius:12px;display:grid;gap:10px}
+.fin-fieldset legend,.fin-subtitle,.fin-detail b{font-weight:650}
+.fin-fieldset legend{padding:0 6px}
+.fin-subtitle{font-size:1rem;margin:20px 0 8px}
+.fin-person-list{display:grid;gap:5px}
+.fin-person{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:34px}
+.fin-person-value{display:flex;gap:6px;width:124px;flex-shrink:0;align-items:center}
+.fin-person-value small{min-width:24px;color:#65736b}
+.fin-person-value input{padding:6px 8px}
+.fin-form [hidden]{display:none!important}
+.fin-footer{display:flex;justify-content:flex-end;gap:9px;border-top:1px solid #dce3db;padding-top:15px}
+.fin-error,.fin-negative{color:#a34628}
+.fin-positive{color:#28674e}
+.fin-error{overflow-wrap:anywhere}
+.fin-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr));gap:14px}
+.fin-metric,.fin-budget-top{padding:20px 22px}
+.fin-metric{display:grid;gap:8px;height:100%;box-sizing:border-box}
+.fin-metric span,.fin-budget-top span,.fin-detail>span,.fin-note,.fin-search,.fin-usage>span{color:#53655d;font-size:.84rem}
+.fin-metric strong,.fin-budget-top strong,.fin-detail>strong{font-size:clamp(21px,2.1vw,32px);font-weight:700;letter-spacing:-.035em;line-height:1.25}
+.fin-metric strong small{font-size:.85rem;font-weight:500}
+.fin-panel{padding:0;overflow:hidden}
+.fin-section,.fin-budget-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fin-section{padding:18px 22px}
+.fin-section h2{font-size:1.05rem;margin:0;font-weight:700}
+.fin-budget-top>div,.fin-detail{display:grid;gap:7px}
+.fin-scroll{overflow-x:auto}
+.fin-table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}
+.fin-table td,.fin-table th{padding:12px 15px;line-height:1.5;border-top:1px solid #e3e8e2;vertical-align:middle}
+.fin-table th{font-size:.78rem;font-weight:600;color:#53655d;background:#f6f8f4;white-space:nowrap}
+.fin-table td{overflow-wrap:anywhere}
+.fin-table td:first-child,.fin-table th:first-child{padding-left:22px}
+.fin-table td:last-child,.fin-table th:last-child{padding-right:22px}
+.fin-table small{display:block;color:#65736b;font-size:.78rem;margin-top:3px}
+.fin-num,.fin-link,.fin-positive,.fin-negative{white-space:nowrap}
+.fin-link{cursor:pointer;color:#27624c;background:transparent;border:0;padding:4px;font:inherit;font-size:.83rem;text-decoration:underline;text-underline-offset:3px}
+.fin-empty{text-align:center;color:#66746e;padding:28px 16px;margin:0}
+.fin-note{padding:15px 22px;margin:0;line-height:1.7;border-top:1px solid #e3e8e2}
+.fin-search,.fin-usage{margin:0 22px 18px}
+.fin-search{max-width:350px}
+.fin-search input,.fin-person-value input{border:1px solid #cdd7ce;border-radius:7px;font:inherit;color:inherit;background:#fff}
+.fin-search input{padding:9px 12px}
+.fin-person-value input:disabled{background:#f1f4ef}
+.fin-track{margin-top:7px;height:8px;background:#e6ece4;border-radius:10px;overflow:hidden}
+.fin-track i{display:block;height:100%;background:#478263}
+.fin-detail dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:.9rem}
+.fin-detail dt{color:#65736b}
+.fin-detail dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:640px){
+  .fin-section,.fin-budget-top,.fin-metric{padding:15px}
+  .fin-page{gap:12px}
+  .fin-table{font-size:.83rem;min-width:460px}
+  .fin-detail+.fin-subtitle+[data-split] .fin-table{min-width:0}
+  .fin-table th,.fin-table td{padding:9px 10px}
+  .fin-table td:first-child,.fin-table th:first-child{padding-left:15px}
+  .fin-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .fin-metric strong{overflow-wrap:anywhere}
+  .fin-search,.fin-usage{margin-right:15px;margin-left:15px}
+}

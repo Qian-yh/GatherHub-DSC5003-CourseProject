@@ -1,0 +1,12 @@
+GatherHub 完整项目
+
+直接演示：用新版 Edge 或 Chrome 打开“单文件演示.html”。默认进入东京旅行示例，修改保存在当前浏览器。
+
+运行前后端：
+1. 准备 Java 17 或以上、MySQL 8，并为本项目新建空数据库 gatherhub（utf8mb4）。在该数据库导入 database/gatherhub_databasebackup.sql。database/scripts 下另附原始分步脚本。
+2. 检查 backend/src/main/resources/application.properties 中数据库地址和用户名。在准备启动后端的 PowerShell 窗口设置数据库密码：
+   $env:GATHERHUB_DB_PASSWORD = '你的本机数据库密码'
+3. 进入 backend 目录，运行 .\mvnw.cmd spring-boot:run 。首次运行需要下载 Maven 及项目依赖。
+4. 浏览器打开 http://localhost:8080/ ，点击右上角“本地演示”，选择“连接项目后端”，API 地址填 http://localhost:8080/api 。应用后使用该后端账号登录，或注册新账号。
+
+前端可编辑源码在 backend/src/main/resources/static。参与人、评论、预算与历史结算的扩展控制器已放入后端 controller 目录。docs 包含项目书、字段约定和原后端资料。
